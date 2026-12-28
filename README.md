@@ -21,7 +21,7 @@ Számítógép és USB-kábel kell hozzá. E-mailben vagy a „Send to Kindle”
 
 1. A Kindle-ön nyisd meg: **Beállítások > Nyelv és szótárak > Szótárak** (Settings > Language & Dictionaries > Dictionaries).
 2. Koppints az **English** sorra. *Ezen az oldalon még a régi szótárad neve látszik, ez rendben van.*
-3. A megnyíló listában válaszd ezt: **Angol-magyar szótár 2.0**, majd **OK**.
+3. A megnyíló listában válaszd ezt: **Angol-magyar szótár 2.1**, majd **OK**.
 
 Kész! Nyiss meg egy angol könyvet, és tartsd rajta az ujjad egy szón.
 

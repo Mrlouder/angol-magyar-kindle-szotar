@@ -92,19 +92,19 @@ if __name__=='__main__':
             o.write(NS+'<mbp:frameset>\n'); o.writelines(map(entry,W[i:i+N])); o.write('</mbp:frameset></body></html>')
     n1,n2,n3=len(E),len(D),sum(map(len,IF.values()))
     ft=lambda n:f'{n:,}'.replace(',',' ')
-    open(f'{out}/cim.html','w',encoding='utf8').write(NS+f'''<h1>Angol-magyar szótár</h1><h3>2.0, bővített kiadás, 2026. december</h3>
+    open(f'{out}/cim.html','w',encoding='utf8').write(NS+f'''<h1>Angol-magyar szótár</h1><h3>2.1, bővített kiadás, 2026. december</h3>
 <p>{ft(n1)} magyarra fordított címszó, további {ft(n2)} ritka szó rövid angol magyarázattal, {ft(n3)} ragozott alak.</p>
 <h3>Rövidítések</h3><p>fn: főnév, ige, mn: melléknév, hsz: határozószó, nm: névmás, elölj.: elöljáró, ksz: kötőszó, isz: indulatszó, szn: számnév, det.: névelő, determináns, tul.: tulajdonnév, röv.: rövidítés, kif.: kifejezés, tsz.: többes szám. → a szó egy másik szó ragozott alakja. ≈ rokon értelmű szó. ▸ példamondat. • kifejezések. szleng, durva: így jelölve. (angolul): nincs magyar megfelelő az adatokban, angol magyarázat olvasható. sg: vmi, sy: vki.</p>
 <h3>Források</h3><p>FreeDict English-Hungarian (Vonyó Attila, GPL), angol és magyar Wikiszótár (CC BY-SA, a wiktextract / kaikki.org feldolgozásával), a magyar Wikipédia címszópárjai (CC BY-SA), példamondatok: Tatoeba (tatoeba.org, CC BY 2.0), saját kiegészítések.</p><p>Szabadon használható és továbbadható a GNU GPL 3.0 szerint. Letöltés és forrás: github.com/Mrlouder/angol-magyar-kindle-szotar</p></body></html>''')
     man=''.join(f'<item id="i{k}" href="{f}" media-type="application/xhtml+xml"/>' for k,f in enumerate(['cim.html']+files))
     cov='<item id="cover" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'
     open(f'{out}/szotar.opf','w',encoding='utf8').write(f'''<?xml version="1.0" encoding="utf-8"?>
-<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf"><dc:title>Angol-magyar szótár 2.0</dc:title><dc:language>en</dc:language><dc:identifier id="uid">angol-magyar-kindle-szotar-2-0</dc:identifier><dc:creator>Angol-magyar szótár</dc:creator><dc:date>2026-12-28</dc:date><meta name="cover" content="cover"/><x-metadata><DictionaryInLanguage>en</DictionaryInLanguage><DictionaryOutLanguage>hu</DictionaryOutLanguage><DefaultLookupIndex>en</DefaultLookupIndex></x-metadata></metadata>
+<package version="2.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf"><dc:title>Angol-magyar szótár 2.1</dc:title><dc:language>en</dc:language><dc:identifier id="uid">angol-magyar-kindle-szotar-2-1</dc:identifier><dc:creator>Angol-magyar szótár</dc:creator><dc:date>2026-12-28</dc:date><meta name="cover" content="cover"/><x-metadata><DictionaryInLanguage>en</DictionaryInLanguage><DictionaryOutLanguage>hu</DictionaryOutLanguage><DefaultLookupIndex>en</DefaultLookupIndex></x-metadata></metadata>
 <manifest>{cov}{man}</manifest><spine>{''.join(f'<itemref idref="i{k}"/>' for k in range(len(files)+1))}</spine></package>''')
     try:
         from PIL import Image,ImageDraw,ImageFont
         im=Image.new('RGB',(1200,1800),'white'); d=ImageDraw.Draw(im); F=lambda s:ImageFont.truetype('C:/Windows/Fonts/georgiab.ttf',s)
-        d.rectangle((60,60,1140,1740),outline='black',width=12); d.text((600,560),'ANGOL',font=F(170),fill='black',anchor='mm'); d.text((600,760),'MAGYAR',font=F(170),fill='black',anchor='mm'); d.line((300,900,900,900),fill='black',width=8); d.text((600,1010),'szótár',font=F(110),fill='black',anchor='mm'); d.text((600,1560),'2.0 bővített kiadás',font=F(64),fill='black',anchor='mm')
+        d.rectangle((60,60,1140,1740),outline='black',width=12); d.text((600,560),'ANGOL',font=F(170),fill='black',anchor='mm'); d.text((600,760),'MAGYAR',font=F(170),fill='black',anchor='mm'); d.line((300,900,900,900),fill='black',width=8); d.text((600,1010),'szótár',font=F(110),fill='black',anchor='mm'); d.text((600,1560),'2.1 bővített kiadás',font=F(64),fill='black',anchor='mm')
         im.save(f'{out}/cover.jpg',quality=88)
     except ImportError: print('nincs PIL')
     print(len(W),len(files),sum(os.path.getsize(f'{out}/{f}') for f in files)/1e6,'MB')
