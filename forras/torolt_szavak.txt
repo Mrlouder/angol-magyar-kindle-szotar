@@ -1,0 +1,42 @@
+eager learning
+blackboard system
+constrained conditional model
+cross compiler
+preprocessor macro
+MAC flooding attack
+Vogel's approximation method
+0-1 knapsack problem
+criss-cross algorithm
+subset sum problem
+knight's tour problem
+isolation forest algorithm
+static member function
+type traits library
+Hilbert R-tree
+list comprehension
+cutting-stock problem
+végtelen halmaz
+premissza
+szívféreg
+ezomeprazol
+röntgen
+zöldcitrom
+ketoacidózis
+discrete-time Fourier transform
+passwd
+pegaspargase
+ethyl eicosapentaenoic acid
+maftivimab
+ant colony optimization
+freeCodeCamp
+multiple instruction, multiple data
+djb
+newsvendor problem
+bootstrap aggregating
+subtype polymorphism
+computational economics
+virtual constructor
+computational humor
+FAANG
+GFS
+candrabindu
