@@ -16,7 +16,7 @@ Számítógép és USB-kábel kell hozzá. E-mailben vagy a „Send to Kindle”
 
 1. Kösd a Kindle-t USB-kábellel a számítógéphez.
 2. Nyisd meg a Fájlkezelőben az **Ez a gép**, majd a **Kindle** elemet. (Ha itt egy **Internal Storage** mappát látsz, lépj be abba is.)
-3. Nyisd meg a **documents** mappát, és másold bele a letöltött fájlt.
+3. Nyisd meg a **documents** mappát, azon belül a **dictionaries** mappát, és ide másold a letöltött fájlt: `documents\dictionaries`. (Ha nálad nincs **dictionaries** mappa, másold a **documents** mappába.)
 4. Ha kész a másolás, válaszd le a Kindle-t.
 
 ### 2. Állítsd be szótárnak
@@ -75,4 +75,4 @@ Kell hozzá Windows, Python 3, a Pillow csomag és a `kindlegen.exe`, amely a [K
 
 ---
 
-**In English:** a free English-Hungarian dictionary for Kindle e-readers (235,000 entries, inflected forms, slang, example sentences). [Download the .mobi file](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/latest/download/Angol-magyar-szotar.mobi), copy it to the `documents` folder of your Kindle over USB, then pick it under Settings > Language & Dictionaries > Dictionaries > English.
+**In English:** a free English-Hungarian dictionary for Kindle e-readers (235,000 entries, inflected forms, slang, example sentences). [Download the .mobi file](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/latest/download/Angol-magyar-szotar.mobi), copy it to the `documents\dictionaries` folder of your Kindle over USB, then pick it under Settings > Language & Dictionaries > Dictionaries > English.
