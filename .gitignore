@@ -1,0 +1,4 @@
+*.mobi
+kindlegen.exe
+__pycache__/
+NAPLO.md
