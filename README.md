@@ -1,6 +1,8 @@
 # Angol-magyar szótár Kindle-re
 
-Olvasol angolul a Kindle-ödön? Ezzel a szótárral elég **rajta tartani az ujjad egy szón**, és megjelenik a magyar fordítása. Ingyenes, és internet sem kell hozzá.
+Kindle-re már régóta elérhető az interneten egy angol-magyar szótár, az 1.6-os verzió. Abból viszont sok kifejezés és szleng hiányzik, ezért olvasás közben gyakran nem találtam meg benne, amit kerestem.
+
+Ezért készítettem egy bővebb változatot. A cél az, hogy **szinte minden angol szót ki lehessen szótárazni**, amivel egy könyvben találkozol: a ritkább szavakat, a kifejezéseket és a szlenget is. Ingyenes, és internet sem kell hozzá.
 
 ## [⬇ A szótár letöltése (kb. 23 MB)](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/latest/download/Angol-magyar-szotar.mobi)
 
