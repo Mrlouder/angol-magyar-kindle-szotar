@@ -27,6 +27,10 @@ Számítógép és USB-kábel kell hozzá. E-mailben vagy a „Send to Kindle”
 
 Kész! Nyiss meg egy angol könyvet, és tartsd rajta az ujjad egy szón.
 
+## Kobóra is van
+
+Ugyanez a szótár Kobo olvasóra is elérhető. A letöltés és a telepítés leírása [ezen az oldalon](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/tag/kobo-proba) van.
+
 ## Ha valami nem működik
 
 | Mi a gond? | Mit tegyél? |
@@ -66,6 +70,8 @@ Az adatok válogatva, átszerkesztve kerültek a szótárba. Az egész a [GNU GP
 
 Kell hozzá Windows, Python 3, a Pillow csomag és a `kindlegen.exe`, amely a [Kindle Previewer 3](https://www.amazon.com/Kindle-Previewer/b?node=21381691011) része. A `kindlegen.exe` fájlt másold a `forras` mappába, majd ott futtasd: `python -X utf8 epites.py`.
 
+A Kobo-változathoz a [dictgen](https://github.com/pgaskin/dictutil) kell: `python -X utf8 kobo.py <a dictgen.exe útvonala>`.
+
 - `szotar_adat.json.xz`: a teljes szótári adat
 - `kezi_szavak.txt`: kézzel felvett szavak
 - `kezi_javitasok.txt`: teljes szócikket felülíró javítások
@@ -75,4 +81,4 @@ Kell hozzá Windows, Python 3, a Pillow csomag és a `kindlegen.exe`, amely a [K
 
 ---
 
-**In English:** a free English-Hungarian dictionary for Kindle e-readers (235,000 entries, inflected forms, slang, example sentences). [Download the .mobi file](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/latest/download/Angol-magyar-szotar.mobi), copy it to the `documents\dictionaries` folder of your Kindle over USB, then pick it under Settings > Language & Dictionaries > Dictionaries > English.
+**In English:** a free English-Hungarian dictionary for Kindle e-readers (235,000 entries, inflected forms, slang, example sentences). [Download the .mobi file](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/latest/download/Angol-magyar-szotar.mobi), copy it to the `documents\dictionaries` folder of your Kindle over USB, then pick it under Settings > Language & Dictionaries > Dictionaries > English. A [Kobo version](https://github.com/Mrlouder/angol-magyar-kindle-szotar/releases/tag/kobo-proba) is also available.

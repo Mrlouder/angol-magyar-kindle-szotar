@@ -1,4 +1,5 @@
 *.mobi
+*.zip
 kindlegen.exe
 __pycache__/
 NAPLO.md
